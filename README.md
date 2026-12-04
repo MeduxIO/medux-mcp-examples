@@ -32,6 +32,10 @@ Examples written for a Medux Workshop page rather than a published tutorial. The
 | --- | --- | --- | --- |
 | Face Swap Plus (video) | [Claude example](examples/claude/edit/face-swap-plus/README.md) — tested with Claude Code | [Codex example](examples/codex/edit/face-swap-plus/README.md) — documentation-derived | [medux.io/workshop/face-swap-plus](https://medux.io/workshop/face-swap-plus) |
 
+### Showcase
+
+Short demo videos for 25 Medux Workshop features, each with a guide, a link to the matching Workshop page and ready-to-use social copy. Browse the [showcase gallery](showcase/README.md).
+
 ### Codex examples
 
 These examples use Codex workspace language, local file inspection, explicit command/tool approval, and local result verification.
